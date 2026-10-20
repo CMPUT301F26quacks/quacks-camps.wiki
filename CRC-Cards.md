@@ -1,4 +1,3 @@
-CRC Cards
 <img width="712" height="691" alt="CRC Cards 1" src="https://github.com/user-attachments/assets/dc0f1779-d1f4-4792-bda2-202d86907606" />
 <img width="712" height="690" alt="CRC Cards 2" src="https://github.com/user-attachments/assets/9401726a-ddf9-4a8e-bc81-02ef1e3464c5" />
 <img width="712" height="691" alt="CRC Cards 3" src="https://github.com/user-attachments/assets/0a3d4163-78df-48ec-b720-165c3d7ec2f3" />
