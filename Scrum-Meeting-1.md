@@ -3,7 +3,7 @@
 - Location: Lab Section
 - Duration: 45 minutes
 
-# Attendance:
+# Attendance
 - [x] Cohen
 - [x] Nate
 - [x] Selena
