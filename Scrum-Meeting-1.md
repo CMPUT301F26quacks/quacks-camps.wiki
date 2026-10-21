@@ -17,7 +17,7 @@
 | Name | What did you do last week? | What are you doing this week? | What's blocking you? |
 | ---- | -------------------------- | ----------------------------- | -------------------- |
 | Cohen | Reviewed Backlog, helped with Inital UI mockup | Dividing and starting User Stories | A LOT of midterms next week |
-| Nate | ? | ? | ? |
+| Nate | Completed all the Entrant Screens in Figma | Planning which user stories we want to complete and dividing tasks among members. | Midterms |
 | Selena | Finished Campsite Owners UI mockup + reviewed and made appropriate adjustements to mockup | Arranging meeting time to work on project | Mental roadblock regarding due dates |
 | Jeremy | ? | ? | ? |
 | Divyesh | ? | ? | ? |
