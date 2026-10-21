@@ -1,0 +1,24 @@
+# Setting
+- Date: October 20, 2026
+- Location: Lab Section
+- Duration: 45 minutes
+
+# Attendance:
+- [x] Cohen
+- [x] Nate
+- [x] Selena
+- [x] Jeremy
+- [x] Divyesh
+- [x] Lakshya
+# Agenda
+1. Discuss progress on individual tasks
+2. Discuss Project Part 3 deliverables
+
+| Name | What did you do last week? | What are you doing this week? | What's blocking you? |
+| ---- | -------------------------- | ----------------------------- | -------------------- |
+| Cohen | Reviewed Backlog, helped with Inital UI mockup | Dividing and starting User Stories | A LOT of midterms next week |
+| Nate | ? | ? | ? |
+| Selena | ? | ? | ? |
+| Jeremy | ? | ? | ? |
+| Divyesh | ? | ? | ? |
+| Lakshya | ? | ? | ? |
