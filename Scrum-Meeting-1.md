@@ -21,4 +21,4 @@
 | Selena | Finished Campsite Owners UI mockup + reviewed and made appropriate adjustements to mockup | Arranging meeting time to work on project | Mental roadblock regarding due dates |
 | Jeremy | Reviewed and refined CRC cards, uploaded them to GitHub | Reviewing the backlog and the UI and planning future meetings | Multiple midterms and projects |
 | Divyesh | ? | ? | ? |
-| Lakshya | ? | ? | ? |
+| Lakshya | Finished admin UI in Figma | Looking at part 3 and getting started on the project | Nothing as of now |
