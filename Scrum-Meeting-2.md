@@ -1,0 +1,43 @@
+# Setting
+- Date: October 27, 2026
+- Location: Lab Section
+- Duration: 30 minutes
+
+# Attendance
+- [x] Cohen
+- [x] Nate
+- [x] Selena
+- [x] Jeremy
+- [x] Divyesh
+- [x] Lakshya
+# Agenda
+1. Discuss Project Part 2 Feedback
+2. Discuss progress on individual tasks
+3. Discuss Project Part 3 deliverables
+## Project Part 2 Feedback
+No Notes
+## Standup
+| Name | What did you do last week? | What are you doing this week? | What's blocking you? |
+| ---- | -------------------------- | ----------------------------- | -------------------- |
+| Cohen | Organized User Stories by functionality, started working on Owner Home UI | Continue working on Owner Home UI and campsite registration | Midterm onslaught this weekend |
+| Nate | ? | ? | ? |
+| Selena | ? | ? | ? |
+| Jeremy | ? | ? | ? |
+| Divyesh | ? | ? | ? |
+| Lakshya | ? | ? | ? |
+## Project Part 3
+* Update backlog regularly
+  * Move in progress user stories to proper label (assign yourself too)
+* LLM technically allowed but highly discouraged
+  * Document usage (Prompt used etc.)
+  * Will result in loss of marks, you’re not participating the LLM is
+  * Researching how to fix bug (Google search AI) is fine
+* UML
+  * Use it for planning, not afterwards
+  * DO IT NOW
+  * Remember, it should be human readable
+  * Make the KEY classes
+* Other
+  * EVERYONE NEEDS TO CONTRIBUTE CODE
+  * Doesn’t need to optimal
+  * TIP: if there’s a tool to help, USE IT (ex: if there’s some sort of QR code helper)
