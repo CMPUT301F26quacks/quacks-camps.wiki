@@ -11,6 +11,7 @@ Selena, Nate, Cohen, Lakshya, Divyesh, Jeremy
 # Meeting Logs
 ## Scrums
 - [Scrum Meeting 1](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/Scrum-Meeting-1)
+- [Scrum Meeting 2](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/Scrum-Meeting-2)
 ## Meetings
 - [Meeting 1](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/Meeting-1)
 
