@@ -20,7 +20,7 @@ No Notes
 | Name | What did you do last week? | What are you doing this week? | What's blocking you? |
 | ---- | -------------------------- | ----------------------------- | -------------------- |
 | Cohen | Organized User Stories by functionality, started working on Owner Home UI | Continue working on Owner Home UI and campsite registration | Midterm onslaught this weekend |
-| Nate | ? | ? | ? |
+| Nate | Created home page with buttons leading to Entrant Home and Campsite Home. Created MVC folders. | Working on navigation bar + entrant home | Managing Midterms |
 | Selena | ? | ? | ? |
 | Jeremy | ? | ? | ? |
 | Divyesh | ? | ? | ? |
