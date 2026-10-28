@@ -21,7 +21,7 @@ No Notes
 | ---- | -------------------------- | ----------------------------- | -------------------- |
 | Cohen | Organized User Stories by functionality, started working on Owner Home UI | Continue working on Owner Home UI and campsite registration | Midterm onslaught this weekend |
 | Nate | Created home page with buttons leading to Entrant Home and Campsite Home. Created MVC folders. | Working on navigation bar + entrant home | Managing Midterms |
-| Selena | ? | ? | ? |
+| Selena | Discussed with team members with responsibilities to divy up + identifying model classes | Working on finishing creating model classes  | job hunt.... |
 | Jeremy | ? | ? | ? |
 | Divyesh | ? | ? | ? |
 | Lakshya | ? | ? | ? |
