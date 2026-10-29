@@ -24,7 +24,7 @@ No Notes
 | Selena | Discussed with team members with responsibilities to divy up + identifying model classes | Working on finishing creating model classes  | job hunt.... |
 | Jeremy | Created skeleton for User superclass and Entrant class, researched methods for accessing deviceId | Rework devideId after Firebase is set up | Midterms and busy work schedule |
 | Divyesh | ? | ? | ? |
-| Lakshya | ? | ? | ? |
+| Lakshya | started on the lottery listing | continue working on building it |  |
 ## Project Part 3
 * Update backlog regularly
   * Move in progress user stories to proper label (assign yourself too)
