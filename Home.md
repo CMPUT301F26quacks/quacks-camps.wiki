@@ -15,4 +15,4 @@ Selena, Nate, Cohen, Lakshya, Divyesh, Jeremy
 ## Meetings
 - [Meeting 1](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/Meeting-1)
 - [Meeting 2](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/Meeting-2)
-
+- [Meeting 3](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/Meeting-3)
