@@ -1,7 +1,7 @@
 # Setting
 - Date: November 1, 2026
 - Location: Online (Google Meet)
-- Duration: 40 minutes
+- Duration: 30 minutes
 
 # Attendance
 - [x] Cohen
