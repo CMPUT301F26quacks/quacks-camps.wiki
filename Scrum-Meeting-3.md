@@ -1,0 +1,31 @@
+# Setting
+- Date: November 3, 2026
+- Location: Lab Section
+- Duration: 30 minutes
+
+# Attendance
+- [x] Cohen
+- [x] Nate
+- [x] Selena
+- [x] Jeremy
+- [x] Divyesh
+- [x] Lakshya
+# Agenda
+1. Discuss progress on individual tasks (Standup)
+2. Discuss Project Part 3 deliverables
+## Standup
+| Name | What did you do last week? | What are you doing this week? | What's blocking you? |
+| ---- | -------------------------- | ----------------------------- | -------------------- |
+| Cohen | Connected app to firebase, figured out image upload, completed most of campsite registration | Fully campsite registration, work on displaying owned campsites | Freedom! |
+| Nate | ? | ? | ? |
+| Selena | ? | ? | ? |
+| Jeremy | ? | ? | ? |
+| Divyesh | ? | ? | ? |
+| Lakshya | ? | ? | ? |
+# Project Part 3
+* Demo will be held in lab on November 17th
+  * Should display all the completed User Stories so far
+  * No bugs
+  * No restarting the app midway
+* UML
+  * Should contain Composable functions as classes
