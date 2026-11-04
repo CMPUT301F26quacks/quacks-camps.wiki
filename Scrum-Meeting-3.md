@@ -17,7 +17,7 @@
 | Name | What did you do last week? | What are you doing this week? | What's blocking you? |
 | ---- | -------------------------- | ----------------------------- | -------------------- |
 | Cohen | Connected app to firebase, figured out image upload, completed most of campsite registration | Fully campsite registration, work on displaying owned campsites | Freedom! |
-| Nate | ? | ? | ? |
+| Nate | Created NavBar and did Cards for Entrant Home | Finishing all my assigned user stories | Midterm on friday I have to study for |
 | Selena | Completed all model classes except admin, finished around half of assigned user stories | Complete rest of assigned user stories | ᵖᵉʳᶦᵒᵈ ᶜʳᵃᵐᵖˢ |
 | Jeremy | ? | ? | ? |
 | Divyesh | ? | ? | ? |
