@@ -18,7 +18,7 @@
 | ---- | -------------------------- | ----------------------------- | -------------------- |
 | Cohen | Connected app to firebase, figured out image upload, completed most of campsite registration | Fully campsite registration, work on displaying owned campsites | Freedom! |
 | Nate | ? | ? | ? |
-| Selena | ? | ? | ? |
+| Selena | Completed all model classes except admin, finished around half of assigned user stories | Complete rest of assigned user stories | ᵖᵉʳᶦᵒᵈ ᶜʳᵃᵐᵖˢ |
 | Jeremy | ? | ? | ? |
 | Divyesh | ? | ? | ? |
 | Lakshya | ? | ? | ? |
