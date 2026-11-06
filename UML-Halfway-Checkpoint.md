@@ -1,1 +1,2 @@
-<img width="716" height="370" alt="UML Halfway" src="https://github.com/CMPUT301F26quacks/quacks-camps/blob/dev/wiki_images/UML%20halfway%20draft.png" />
+
+<img  alt="2222 (1)" src="https://github.com/user-attachments/assets/9efa66cf-b4ae-40be-a254-3eb44a618068" />
