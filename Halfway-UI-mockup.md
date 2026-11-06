@@ -1,2 +1,3 @@
 
-<img alt="halfwayUIMockup2" src="https://github.com/user-attachments/assets/237bbf0f-da72-4062-9bb6-f814b3577a41" />
+<img  alt="halfwayUIMockup3" src="https://github.com/user-attachments/assets/6a0ef6c7-21f6-43dd-9d70-7f606c47a55f" />
+
