@@ -7,6 +7,7 @@ Selena, Nate, Cohen, Lakshya, Divyesh, Jeremy
 - [CRC Cards](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/CRC-Cards)
 - UI Mockup
      - [Initial](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/Initial-UI-Mockup-Storyboard)
+     - [Halfway](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/Halfway-UI-mockup)
 - UML Diagrams
      - [Halfway Checkpoint](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/UML-Halfway-Checkpoint)
 
