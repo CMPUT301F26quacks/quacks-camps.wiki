@@ -21,7 +21,7 @@
 | ---- | -------------------------- | ----------------------------- | -------------------- |
 | Cohen | Completed most owner screens | Complete updating lottery updates, work out multiple campsites | Other class work |
 | Nate | Completed the Entrant Home and Detail Campsite Pages | Finishing Entrant Screen Compatibility with lottery | N/A |
-| Selena | Completed campsite history screen for campsite owner, entrant can rate, qr code functionality | Start doing admin model classes + finish at least 1-2 user stories|  Group project for another class + out of town fri-sat |
+| Selena | Completed campsite history screen for campsite owner, entrant can rate, qr code functionality | Start doing admin model classes + US03.04.01|  Group project for another class + out of town fri-sat |
 | Jeremy | ? | ? | ? |
 | Divyesh | ? | ? | ? |
 | Lakshya | ? | ? | ? |
