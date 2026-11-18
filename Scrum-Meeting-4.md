@@ -20,7 +20,7 @@
 | Name | What did you do last week? | What are you doing this week? | What's blocking you? |
 | ---- | -------------------------- | ----------------------------- | -------------------- |
 | Cohen | Completed most owner screens | Complete updating lottery updates, work out multiple campsites | Other class work |
-| Nate | ? | ? | ? |
+| Nate | Completed the Entrant Home and Detail Campsite Pages | Finishing Entrant Screen Compatibility with lottery | N/A |
 | Selena | ? | ? | ? |
 | Jeremy | ? | ? | ? |
 | Divyesh | ? | ? | ? |
