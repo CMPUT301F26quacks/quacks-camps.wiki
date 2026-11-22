@@ -23,7 +23,7 @@ No Notes
 | Nate | Created home page with buttons leading to Entrant Home and Campsite Home. Created MVC folders. | Working on navigation bar + entrant home | Managing Midterms |
 | Selena | Discussed with team members with responsibilities to divy up + identifying model classes | Working on finishing creating model classes  | job hunt.... |
 | Jeremy | Created skeleton for User superclass and Entrant class, researched methods for accessing deviceId | Rework devideId after Firebase is set up | Midterms and busy work schedule |
-| Divyesh | ? | ? | ? |
+| Divyesh | Looked over my user stories and planned out reservations | Working on the reservation screen and lottery wins | Midterms |
 | Lakshya | started on the lottery listing | continue working on building it | Midterm and another assignment |
 ## Project Part 3
 * Update backlog regularly

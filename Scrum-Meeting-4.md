@@ -23,7 +23,7 @@
 | Nate | Completed the Entrant Home and Detail Campsite Pages | Finishing Entrant Screen Compatibility with lottery | N/A |
 | Selena | Completed campsite history screen for campsite owner, entrant can rate, qr code functionality | Start doing admin model classes + US03.04.01|  Group project for another class + out of town fri-sat |
 | Jeremy | Completed user profile picture feature for the new US | Refining user profile screen and starting messaging system | N/A |
-| Divyesh | ? | ? | ? |
+| Divyesh | Finished notifications, CSV download and hooked everything up to firebase | Starting my admin user stories and intent tests | Need the lottery draw done to test reservations properly |
 | Lakshya | Worked on the uml | work on self assigned user stories | a test on thursday |
 
 # Project Part 3 Feedback
