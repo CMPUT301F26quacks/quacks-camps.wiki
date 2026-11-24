@@ -21,7 +21,7 @@
 | Selena | Completed all model classes except admin, finished around half of assigned user stories | Complete rest of assigned user stories | ᵖᵉʳᶦᵒᵈ ᶜʳᵃᵐᵖˢ |
 | Jeremy | Fixed deviceId to work around FID, and worked on navigating new and existing users from the start | Completing assigned user stories and doing UML | Midterms and working 2 jobs |
 | Divyesh | Got reservations and lottery wins working | Doing notifications, CSV receipts and the date picker | Midterms + job hunt |
-| Lakshya | ? | ? | ? |
+| Lakshya | Worked on waitlist | uml and lottery | Other class assignments |
 # Project Part 3
 * Demo will be held in lab on November 17th
   * Should display all the completed User Stories so far
