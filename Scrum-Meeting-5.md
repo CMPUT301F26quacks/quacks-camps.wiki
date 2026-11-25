@@ -20,7 +20,7 @@
 | ---- | -------------------------- | ----------------------------- | -------------------- |
 | Cohen | Completed owner testing, campsite map location, lottery detail updating | Work out multiple campsites | Nothing... for now |
 | Nate | ? | ? | ? |
-| Selena | ? | ? | ? |
+| Selena | Fixed issue so OwnerReservationHistory retrieves campsites from Firebase, admin can now remove campsites | Finish tests for admin removing campsites, hopefully the rest of my user stories regarding admin and one for entrant | Nothing as of now |
 | Jeremy | ? | ? | ? |
 | Divyesh | ? | ? | ? |
 | Lakshya | ? | ? | ? |
