@@ -21,7 +21,7 @@
 | Cohen | Completed owner testing, campsite map location, lottery detail updating | Work out multiple campsites | Nothing... for now |
 | Nate | Finished entrant campsite filtering, functionality of enter and leave lottery, fixing ui | finishing test cases, rest of assigned user stories, messaging system front end | Philosophy Essay also due monday |
 | Selena | Fixed issue so OwnerReservationHistory retrieves campsites from Firebase, admin can now remove campsites | Finish tests for admin removing campsites, hopefully the rest of my user stories regarding admin and one for entrant | Nothing as of now |
-| Jeremy | ? | ? | ? |
+| Jeremy | Added user profile pictures and added profile info formatting checks | Starting messaging system framework | Working every single day |
 | Divyesh | Got my admin PR merged and closed my admin user stories | Auto lottery draw, polishing admin screens and more intent tests | Need the join waitlist merged to test the draw, Edmonton built world |
 | Lakshya | ? | ? | ? |
 
