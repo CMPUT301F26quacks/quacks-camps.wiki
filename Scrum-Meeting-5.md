@@ -22,7 +22,7 @@
 | Nate | Finished entrant campsite filtering, functionality of enter and leave lottery, fixing ui | finishing test cases, rest of assigned user stories, messaging system front end | Philosophy Essay also due monday |
 | Selena | Fixed issue so OwnerReservationHistory retrieves campsites from Firebase, admin can now remove campsites | Finish tests for admin removing campsites, hopefully the rest of my user stories regarding admin and one for entrant | Nothing as of now |
 | Jeremy | ? | ? | ? |
-| Divyesh | ? | ? | ? |
+| Divyesh | Got my admin PR merged and closed my admin user stories | Auto lottery draw, polishing admin screens and more intent tests | Need the join waitlist merged to test the draw, Edmonton built world |
 | Lakshya | ? | ? | ? |
 
 # Project Part 4 Demo
