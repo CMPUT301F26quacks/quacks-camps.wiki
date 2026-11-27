@@ -23,7 +23,7 @@
 | Selena | Fixed issue so OwnerReservationHistory retrieves campsites from Firebase, admin can now remove campsites | Finish tests for admin removing campsites, hopefully the rest of my user stories regarding admin and one for entrant | Nothing as of now |
 | Jeremy | Added user profile pictures and added profile info formatting checks | Starting messaging system framework | Working every single day |
 | Divyesh | Got my admin PR merged and closed my admin user stories | Auto lottery draw, polishing admin screens and more intent tests | Need the join waitlist merged to test the draw, Edmonton built world |
-| Lakshya | ? | ? | ? |
+| Lakshya | Worked on 3 Campsite Owner User Stories | Work on the Admin Side | a quiz but nothing more |
 
 # Project Part 4 Demo
 * Check canvas for more information
