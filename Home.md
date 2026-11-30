@@ -10,7 +10,7 @@ Selena, Nate, Cohen, Lakshya, Divyesh, Jeremy
      - [Halfway](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/Halfway-UI-mockup)
 - UML Diagrams
      - [Halfway Checkpoint](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/UML-Halfway-Checkpoint)
-
+     - [Final Checkpoint](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/UML-Final-Checkpoint)
 # Meeting Logs
 ## Scrums
 - [Scrum Meeting 1](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/Scrum-Meeting-1)
