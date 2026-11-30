@@ -8,6 +8,7 @@ Selena, Nate, Cohen, Lakshya, Divyesh, Jeremy
 - UI Mockup
      - [Initial](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/Initial-UI-Mockup-Storyboard)
      - [Halfway](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/Halfway-UI-mockup)
+     - [Final](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/Final-UI-mockup)
 - UML Diagrams
      - [Halfway Checkpoint](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/UML-Halfway-Checkpoint)
      - [Final Checkpoint](https://github.com/CMPUT301F26quacks/quacks-camps/wiki/UML-Final-Checkpoint)
